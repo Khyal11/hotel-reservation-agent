@@ -1,0 +1,18 @@
+{
+  "initial_reservation": {
+    "reservation_id": "R123",
+    "guest_name": "John Doe",
+    "check_in_date": "2025-10-15",
+    "check_out_date": "2025-10-18",
+    "room_type": "deluxe",
+    "num_guests": 2,
+    "status": "confirmed",
+    "services": [
+      {
+        "name": "wifi",
+        "details": "Complimentary high-speed internet",
+        "added_at": "2025-09-12T10:00:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "available_services": [
+    {
+      "name": "breakfast",
+      "description": "Continental breakfast served 7-10 AM in the main dining room",
+      "price": 25.0,
+      "category": "dining"
+    },
+    {
+      "name": "parking",
+      "description": "Valet parking service available 24/7",
+      "price": 30.0,
+      "category": "transportation"
+    },
+    {
+      "name": "wifi",
+      "description": "High-speed internet access throughout the hotel",
+      "price": 0.0,
+      "category": "amenities"
+    },
+    {
+      "name": "spa",
+      "description": "Full-service spa with massage and wellness treatments",
+      "price": 150.0,
+      "category": "wellness"
+    },
+    {
+      "name": "airport_shuttle",
+      "description": "Complimentary shuttle service to/from airport",
+      "price": 0.0,
+      "category": "transportation"
+    },
+    {
+      "name": "room_service",
+      "description": "24-hour in-room dining service",
+      "price": 15.0,
+      "category": "dining"
+    }
+  ]
+}

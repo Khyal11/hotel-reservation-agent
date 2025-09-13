@@ -1,0 +1,10 @@
+I need help with a reservation. I believe it's under the name "John Doe" but I'm not sure of the exact reservation ID. Can you find it for me? 
+
+Once you find it, I need to:
+1. Change the check-out date to October 20, 2025 (3 days later than current)
+2. Add breakfast service to the reservation 
+3. Remove any existing services first if there are any
+4. Then add both breakfast and parking services
+5. Show me the final reservation details with all services
+
+This is quite urgent, so please handle all of these steps for me.
